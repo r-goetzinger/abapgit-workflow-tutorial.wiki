@@ -15,6 +15,7 @@ The solution will help the guest to enjoy their stay by delivering answers to al
 * When can I go to breakfast, lunch or dinner?
 * Where is the fitness room?
 * ...
+
 The hotel has multiple benefits
 * Close contact to the guest by provide feedback channel via the app
 * Manage relation to the guest
