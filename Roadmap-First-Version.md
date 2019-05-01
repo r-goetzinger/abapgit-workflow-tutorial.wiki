@@ -1,0 +1,1 @@
+Scope of the first version of the product.
