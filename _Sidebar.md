@@ -4,18 +4,21 @@
 
 Concepts
 
-[Cloud Environment](-)
-
-[Maintenance](-)
-
-[Administration](-)
-
-
+* [Cloud Environment](-)
+* [Maintenance](-)
+* [Administration](-)
 
 ***
 
 Roadmap
 
+* [First Version](-)
+* Year 2020
+
 ***
 
 Pricing
+
+* [Trial](-)
+* [Individual](-)
+* [Enterprise - Hotel Group](-)
