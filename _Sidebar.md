@@ -21,4 +21,4 @@ Pricing
 
 * [Trial](-)
 * [Individual](-)
-* [Enterprise - Hotel Group](-)
+* [Enterprise](-)
