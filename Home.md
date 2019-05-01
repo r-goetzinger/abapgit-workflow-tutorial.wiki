@@ -1,4 +1,4 @@
-# Projekt "Hotel Startup"
+# Projekt "HOTELGO"
 
 ## Why
 Improve the digital experience for hotel guests and establish a good customer relation management between the hotel and their guests.
